@@ -44,13 +44,13 @@ Import from Globalsat devices.
   * Speed/distance import. Globalsat records speed in each point, the plugin tries to convert this to the distance at each port. The total distance is too short for some reason, but the information can be used to debug distance calculations. (See Trails plugin for more information.)
   * Pause detections. Globalsat devices have no marking of pauses. When you pause, the time is just stopped, there is no stop inserted at the recorded points. Distance is still calculated on all distance between points.
 
-> This creates special problems when stopping. It is first when you reset that the device records a point. The GPS position is actually correct if the activity is reset with the reset button, but if reset when connecting to PC, the last GPS point is the last GPS point known when the device had GPS contact instead of the last point when recording.
+  This creates special problems when stopping. It is first when you reset that the device records a point. The GPS position is actually correct if the activity is reset with the reset button, but if reset when connecting to PC, the last GPS point is the last GPS point known when the device had GPS contact instead of the last point when recording.
 
-> To get around this, the plugin tries to detect when a pause has occurred between two GPS points. If the GPS distance between two points is more than 50m and 3 times the Globalsat reported speed\*time between points, the last part is considered to be a pause. (This algorithm may require tuning).
+  To get around this, the plugin tries to detect when a pause has occurred between two GPS points. If the GPS distance between two points is more than 50m and 3 times the Globalsat reported speed\*time between points, the last part is considered to be a pause. (This algorithm may require tuning).
 
-> Only for 625XT, 505 and 580.
+  Only for 625XT, 505 and 580.
 
-> Before 3.2.245, there was no separate setting for this feature, Instead the Settings->Import setting "Split Activities with time gap".
+  Before 3.2.245, there was no separate setting for this feature, Instead the Settings->Import setting "Split Activities with time gap".
   * Max speed/HR per lap is stored as text in Lap comments (ST calculates this data normally).
 
 ## Waypoints, Routes and Courses ##
