@@ -1,0 +1,1 @@
+Please see http://github.com/gerhardol/globalsat-sporttracks-plugin/blob/master/Changes.md
