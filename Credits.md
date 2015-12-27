@@ -11,6 +11,6 @@ Developer.
 Developer and tester
 
 ## Translations ##
-Finish: rookie
-Nedelands: vanomme
-Swedish: zingo/gerhard
+Finish: rookie  
+Nedelands: vanomme  
+Swedish: zingo/gerhard  
